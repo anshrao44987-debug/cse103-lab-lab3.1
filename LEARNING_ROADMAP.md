@@ -1,4 +1,5 @@
-# MY SIX-SEMESTER LEARNING ROADMAP
+# K.R. MANGALAM UNIVERSITY
+# B.Tech CSE — SIX-SEMESTER LEARNING ROADMAP
 
 ## Student Information
 
@@ -8,276 +9,234 @@
 - Current Semester: Semester 1
 - Admission Year: 2026
 - GitHub Username: anshrao44987-debug
-- GitHub Repository: https://github.com/anshrao44987-debug/cse103-lab-lab3.1
+- Repository: cse103-lab-lab3.1
 
 ---
 
 ## 1. Current Skill Assessment
 
+Scale:
+1 = No Knowledge
+2 = Beginner
+3 = Intermediate
+4 = Advanced
+
 | Skill | Current Level |
-|---|---|
-| Python | 2 - Beginner |
-| Linux / Bash | 2 - Beginner |
-| Git / GitHub | 2 - Beginner |
-| Data Structures and Algorithms | 2 - Beginner |
-| Databases | 2 - Beginner |
-| Web Development | 2 - Beginner |
-
-### Level Scale
-
-- 1 - No Knowledge
-- 2 - Beginner
-- 3 - Intermediate
-- 4 - Advanced
+|---|---:|
+| Python | 2 |
+| Linux / Bash | 2 |
+| Git / GitHub | 2 |
+| Data Structures and Algorithms | 2 |
+| Databases | 2 |
+| Web Development | 2 |
 
 ---
 
 ## 2. Career Specialisation
 
-**Chosen Specialisation: Track A - Software / Full-Stack Development**
+Chosen Track: Track A — Software / Full-Stack Development
 
-My goal is to learn frontend development, backend development, databases, APIs, and software deployment.
+My goal is to learn frontend development, backend development,
+databases, APIs, software development and deployment.
 
 ---
 
-## 3. Semester-Wise Learning Roadmap
+## 3. Six-Semester Learning Roadmap
 
-### Semester 1 - Foundations
-**Duration: September 2026 - December 2026**
+### Semester 1 — Foundations
+Period: September 2026 – December 2026
 
-**Skills to Learn:**
+Skills:
 - Python programming fundamentals
 - Linux terminal commands
 - Git and GitHub
 - Binary number systems
 - Basic problem solving
-- HTML and CSS fundamentals
 
-**University Subjects:**
-- Add the exact subjects from the official Semester 1 university timetable.
+University Subjects:
+- Add actual Semester 1 subjects from university timetable.
 
-**Projects:**
+Projects:
 - CSE103 Lab Portfolio
 - GitHub Profile README
-- Basic programming exercises
 
-**Certifications and Practice:**
+Certification:
 - HackerRank Python Basic
-- Complete 30 beginner coding problems.
+
+Practice:
+- Complete 30 beginner Python problems.
 - Practice introductory programming labs.
 
-**Monthly Targets:**
-- November 2026: Review Python fundamentals and complete pending CSE103 lab tasks.
-- December 2026: Complete at least 10 HackerRank Python problems and organise GitHub repositories.
-- December 2026: Complete and document the current lab portfolio and update the GitHub README.
+Monthly Targets:
+- October 2026: Practice Python fundamentals and beginner exercises.
+- November 2026: Complete CSE103 lab exercises.
+- December 2026: Organize GitHub projects and revise programming concepts.
 
-**Weekly Self-Study:**
-- Study 2-3 hours every week beyond scheduled lab hours.
+Weekly Habit:
+- 2–3 hours of self-study every week.
 
----
+### Semester 2 — Core Computer Science
+Period: January 2027 onwards
 
-### Semester 2 - Core Computer Science
-**Duration: January 2027 onwards**
-
-**Skills to Learn:**
+Skills:
 - Arrays and linked lists
 - Stacks and queues
 - Trees
 - Python Object-Oriented Programming
 - C++ fundamentals
 
-**University Subjects:**
-- Add the exact subjects from the official Semester 2 university timetable.
+University Subjects:
+- Add actual Semester 2 subjects from university timetable.
 
-**Projects:**
+Projects:
 - Data Structures Implementation Repository
-- Implement at least five data structures from scratch.
-- Add a README explaining each implementation.
+- Implement at least five data structures.
 
-**Certifications and Practice:**
-- NPTEL Introduction to Programming in Python (if offered).
-- LeetCode Easy problems: 50-problem target.
-- GeeksForGeeks DSA practice.
+Practice:
+- LeetCode Easy
+- GeeksForGeeks DSA
+- NPTEL Python course, if available
 
-**Goals:**
-- Understand basic data structures.
-- Improve programming logic.
-- Maintain organised GitHub repositories.
+Certification:
+- NPTEL Introduction to Programming in Python, if offered.
 
----
+Target:
+- Solve 50 LeetCode Easy problems.
 
-### Semester 3 - Intermediate Skills
+### Semester 3 — Intermediate Skills
 
-**Skills to Learn:**
+Skills:
 - MySQL and SQL
 - Database joins and indexes
-- HTML, CSS and JavaScript
+- HTML
+- CSS
+- JavaScript
 - Operating Systems concepts
-- Database Management Systems
-- Computer Networks fundamentals
+- Computer Networks concepts
 
-**University Subjects:**
-- Add the exact subjects from the official Semester 3 university timetable.
+University Subjects:
+- Add actual Semester 3 subjects from university timetable.
 
-**Project:**
+Project:
 - Student Record Management System using Python and MySQL.
 
-**Certifications and Practice:**
-- Google IT Support Certificate (Coursera, subject to availability).
-- HackerRank SQL practice.
-- freeCodeCamp Responsive Web Design.
+Certification:
+- Google IT Support Certificate (audit option).
 
-**Goals:**
-- Build a database-based application.
-- Understand SQL queries.
-- Develop basic frontend skills.
+Practice:
+- HackerRank SQL
+- freeCodeCamp Responsive Web Design
 
----
+### Semester 4 — Intermediate to Advanced
 
-### Semester 4 - Intermediate to Advanced
-
-**Skills to Learn:**
+Skills:
 - Flask or Django
-- REST APIs
+- REST API development
 - Design and Analysis of Algorithms
 - Software Engineering
-- Database integration
 
-**University Subjects:**
-- Add the exact subjects from the official Semester 4 university timetable.
+University Subjects:
+- Add actual Semester 4 subjects from university timetable.
 
-**Project:**
+Project:
 - Task Manager Application using Flask, SQLite, HTML and CSS.
 
-**Certifications and Practice:**
-- AWS Cloud Practitioner Essentials.
-- LeetCode Medium problems: 30-problem target.
-- HackerRank Problem Solving.
+Learning:
+- AWS Cloud Practitioner Essentials
+- LeetCode Medium
+- HackerRank Problem Solving
 
-**Internship Preparation:**
-- Prepare a professional resume.
-- Start applying for internships.
-- Improve GitHub and LinkedIn profiles.
+Career Target:
+- Start internship applications and networking.
 
-**Goals:**
-- Build a working web application.
-- Understand backend development.
-- Prepare for the chosen specialisation.
+### Semester 5 — Specialisation
 
----
+Chosen Track:
+Track A — Software / Full-Stack Development
 
-### Semester 5 - Specialisation
-
-**Chosen Track: Track A - Software / Full-Stack Development**
-
-**Skills to Learn:**
+Skills:
 - React.js
 - Node.js
 - MongoDB
 - Docker basics
 - REST APIs
-- GraphQL fundamentals
+- GraphQL
 
-**University Subjects:**
-- Add the exact subjects from the official Semester 5 university timetable.
+University Subjects:
+- Add actual Semester 5 subjects from university timetable.
 
-**Projects:**
-- Full-Stack Web Application.
-- Personal Portfolio Website.
-- Two specialisation projects with documentation and live demonstrations.
+Projects:
+- Full-Stack Web Application
+- Personal Portfolio Website
 
-**Certifications:**
+Goals:
+- Complete two specialisation projects.
+- Prepare project demonstrations and documentation.
+- Target a summer internship.
+
+Certification:
 - Meta Front-End Developer Certificate (Coursera).
 
-**Internship:**
-- Target a two-month summer internship.
-- Build professional connections.
-- Apply for software development internship opportunities.
+### Semester 6 — Industry Ready
 
-**Goals:**
-- Develop frontend and backend skills.
-- Complete two specialisation projects.
-- Prepare a professional project portfolio.
+Skills:
+- Advanced full-stack development
+- Software testing
+- Deployment
+- Interview preparation
+- Professional communication
 
----
+University Subjects:
+- Add actual Semester 6 subjects from university timetable.
 
-### Semester 6 - Industry Ready
-
-**Skills to Improve:**
-- Advanced Full-Stack Development
-- Problem Solving
-- Software Development Practices
-- Database Management
-- Application Deployment
-- Interview Preparation
-
-**University Subjects:**
-- Add the exact subjects from the official Semester 6 university timetable.
-
-**Capstone Project:**
-- Complete a major team project with 3-4 members.
+Capstone:
+- Complete a major team capstone project.
+- Work in a team of 3–4 members.
 - Work with a faculty or industry mentor.
-- Maintain project documentation and GitHub code.
 
-**Resume and Portfolio:**
+Career Goals:
 - Prepare a professional two-page resume.
 - Maintain at least three strong projects.
 - Maintain five or more pinned GitHub repositories.
 - Improve LinkedIn professional networking.
-
-**Placement Preparation:**
-- Target 100+ LeetCode problems (Easy and Medium).
-- Practice mock interviews.
-- Prepare for campus placement drives.
-- Apply for suitable off-campus opportunities.
-
-**Final Career Goal:**
-- Become a skilled Software / Full-Stack Developer.
-- Secure a suitable placement or develop strong employment opportunities before graduation.
+- Practice LeetCode problems and mock interviews.
+- Prepare for internships and campus placements.
 
 ---
 
 ## 4. Personal Project Idea
 
-**Project Name: Student Management System**
+Project Name: Student Management System
 
-**Description:**
+Description:
 
-I plan to develop a Student Management System that can store and manage student details, academic records, and other student information.
+I plan to develop a Student Management System that can
+store and manage student details, academic records,
+and other student information.
 
-**Technologies to Learn:**
+Technologies to Learn:
 - Python
 - MySQL
 - HTML
 - CSS
-- JavaScript
 
-**Main Features:**
-- Student registration
-- Student information management
-- Academic record management
-- Search student records
-- Update and manage student details
-
-**Project Goal:**
-
-Build a functional student management application and upload its complete source code and documentation to GitHub.
+Main Features:
+- Add student records
+- View student information
+- Update student details
+- Delete student records
+- Store academic information
 
 ---
 
 ## 5. Mentorship Plan
 
-**Mentor: To be confirmed.**
+Planned Faculty Mentor to Approach:
+Vishal Sir (Subject Coordinator).
 
-I plan to approach a faculty member or senior student at K.R. Mangalam University for guidance regarding:
-
-- Programming skills
-- Project development
-- Internship preparation
-- Career development
-- Technical learning roadmap
-
-I will update this section after confirming the mentor's name.
+I plan to approach Vishal Sir for guidance regarding
+programming, projects, academic development,
+internships and career planning.
 
 ---
 
@@ -285,29 +244,27 @@ I will update this section after confirming the mentor's name.
 
 | Semester | Target Milestone |
 |---|---|
-| Semester 1 | Learn Python, Git and Linux basics; complete CSE103 lab portfolio. |
-| Semester 2 | Complete basic DSA implementation with five data structures. |
-| Semester 3 | Build a database-based Student Management System. |
-| Semester 4 | Build a web application using Flask or Django. |
-| Semester 5 | Complete two specialisation projects and target an internship. |
-| Semester 6 | Complete capstone project and prepare for placements. |
+| Semester 1 | Learn Python, Git and Linux basics |
+| Semester 2 | Complete basic DSA implementation |
+| Semester 3 | Build a database-based project |
+| Semester 4 | Build a web application using Flask or Django |
+| Semester 5 | Complete specialisation projects and seek internship |
+| Semester 6 | Complete capstone and prepare for placements |
 
 ---
 
 ## 7. Final Career Goal
 
-My goal is to become a skilled Software / Full-Stack Developer.
+My goal is to become a skilled Software Developer.
 
-I will continuously improve my programming skills, build practical projects, contribute to GitHub, and prepare for internships and placement opportunities.
+I will continuously improve my programming skills,
+build practical projects, contribute to GitHub,
+and prepare for internship and placement opportunities.
 
-I will update this roadmap at the beginning of every semester according to my learning progress and university subjects.
+I will update this roadmap at the beginning of every semester.
 
 ---
 
-**Prepared by: Raj Rao**
-
-**K.R. Mangalam University**
-
-**B.Tech Computer Science and Engineering**
-
-**Academic Admission Year: 2026**
+Prepared by: Raj Rao
+K.R. Mangalam University
+B.Tech Computer Science and Engineering
