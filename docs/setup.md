@@ -1,21 +1,23 @@
-# Project Setup Guide
+# Setup Guide
 
 ## Prerequisites
-- Python 3 installed
-- Git installed
-- Git Bash or a terminal
+- Python 3.8 or higher
+- Git 2.x or higher
 
-## Setup
-1. Clone the repository.
-2. Open the project folder.
-3. Check that Python is installed:
+## How to Run
 
-   python --version
+1. Clone the repository:
 
-## Run the project
-Run the following command from the repository root:
+   git clone https://github.com/anshrao44987-debug/cse103-lab-lab3.1.git
+
+2. Open the project folder:
+
+   cd cse103-lab-lab3.1
+
+3. Run the Python program:
 
    python src/main.py
 
 ## Tests
-Test cases will be added in the tests directory.
+
+Test files are stored in the tests directory.
