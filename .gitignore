@@ -1,26 +1,22 @@
 # Python bytecode
 __pycache__/
 *.py[cod]
-*$py.class
+*.pyo
 
-# Virtual environments
+# Environment files
+.env
 .venv/
 venv/
 env/
 ENV/
 
 # Build and distribution
-build/
 dist/
+build/
 *.egg-info/
 .eggs/
 
-# Testing and coverage
-.pytest_cache/
-.coverage
-htmlcov/
-
-# IDE and editor files
+# IDE / Editor settings
 .vscode/
 .idea/
 *.swp
@@ -29,9 +25,8 @@ htmlcov/
 # Operating system files
 .DS_Store
 Thumbs.db
-Desktop.ini
 
 # Logs and temporary files
 *.log
 *.tmp
-*.temp
+*.bak
